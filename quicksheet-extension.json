@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-unitconv",
+  "version": "1.0.0",
+  "description": "Universal unit converter for QuickSheet — length, weight, temperature, data, speed, time, volume, pressure. Offline, no API key.",
+  "author": "cemheren",
+  "prefix": "unit:",
+  "repository": "https://github.com/cemheren/quicksheet-unitconv",
+  "runtime": "dotnet",
+  "entrypoint": "QuickSheetUnitConv.dll"
+}
